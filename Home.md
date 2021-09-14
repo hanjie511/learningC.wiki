@@ -2,4 +2,5 @@
 2.[C++的基本数据类型](https://github.com/hanjie511/learningC/wiki/%E5%9F%BA%E6%9C%AC%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)  
 3.[C++的复合类型](https://github.com/hanjie511/learningC/wiki/%E5%A4%8D%E5%90%88%E7%B1%BB%E5%9E%8B)  
 4.[C++的循环和关系表达式](https://github.com/hanjie511/learningC/wiki/%E5%BE%AA%E7%8E%AF%E5%92%8C%E5%85%B3%E7%B3%BB%E8%A1%A8%E8%BE%BE%E5%BC%8F)  
-5.[分支语句和逻辑运算符](https://github.com/hanjie511/learningC/wiki/%E5%88%86%E6%94%AF%E8%AF%AD%E5%8F%A5%E5%92%8C%E9%80%BB%E8%BE%91%E8%BF%90%E7%AE%97%E7%AC%A6)
+5.[分支语句和逻辑运算符](https://github.com/hanjie511/learningC/wiki/%E5%88%86%E6%94%AF%E8%AF%AD%E5%8F%A5%E5%92%8C%E9%80%BB%E8%BE%91%E8%BF%90%E7%AE%97%E7%AC%A6)  
+6.[C++中的函数](https://github.com/hanjie511/learningC/wiki/%E5%87%BD%E6%95%B0)
